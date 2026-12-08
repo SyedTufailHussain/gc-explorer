@@ -1,0 +1,19 @@
+Cluster: NGC 6397  centre 17h40m42.09s -53d40m27.6s
+Harris (2010): E(B-V)=0.18, (m-M)_V=12.37, distance ~2.3 kpc, r_c=0.05', r_h=2.9'
+HUGS (method 1): 17007 stars in catalogue, 13270 with good F606W/F814W photometry
+Chandra CSC 2.1: 82 sources within 2.90'; 63 inside the HUGS field
+Match radius: CSC 95% error radius (+) 0.3" systematic, in quadrature (median 0.47")
+Sources with >=1 star in the error circle: 47
+Expected by chance (8 shifted copies, 8"): 20.2 +/- 2.1
+=> roughly 27 of the matches are likely to be real (which ones needs more information: UV/H-alpha colours, variability)
+
+Very soft sources (upper limits of HR_ms and HR_hm < -0.25, significance >= 5), brightest first:
+  2CXO J174041.4-534004  flux=7.74e-14  HR_ms=-0.69  HR_hm=-0.80  r=0.39'
+  2CXO J174054.5-534044  flux=3.28e-15  HR_ms=-0.62  HR_hm=-0.44  r=1.87'
+  2CXO J174043.0-533831  flux=2.16e-15  HR_ms=-0.70  HR_hm=-0.46  r=1.94'
+
+Matched sources by CMD position of the nearest star:
+  on MS: 24
+  red of MS: 12
+  bright (SGB/RGB/BSS): 9
+  blue of MS: 2

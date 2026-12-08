@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# downloaded catalogues (re-downloaded automatically on first run)
+data/
+*.part

@@ -1,0 +1,16 @@
+Cluster: NGC 362  centre 01h03m14.26s -70d50m55.6s
+Harris (2010): E(B-V)=0.05, (m-M)_V=14.83, distance ~8.6 kpc, r_c=0.18', r_h=0.82'
+HUGS (method 1): 144320 stars in catalogue, 99416 with good F606W/F814W photometry
+Chandra CSC 2.1: 26 sources within 1.00'; 26 inside the HUGS field
+Match radius: CSC 95% error radius (+) 0.3" systematic, in quadrature (median 0.49")
+Sources with >=1 star in the error circle: 25
+Expected by chance (8 shifted copies, 8"): 25.4 +/- 0.7
+=> roughly 0 of the matches are likely to be real (which ones needs more information: UV/H-alpha colours, variability)
+
+Very soft sources (upper limits of HR_ms and HR_hm < -0.25, significance >= 5), brightest first:
+  2CXO J010314.8-705055  flux=3.68e-14  HR_ms=-0.66  HR_hm=-0.77  r=0.05'
+
+Matched sources by CMD position of the nearest star:
+  bright (SGB/RGB/BSS): 18
+  on MS: 6
+  red of MS: 1
